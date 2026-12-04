@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "plimit"
+version = "1.0.0"
+displayName = "Particle Limit"
+description = "Caps the particle count of Particle Mimicry particle emitters at 100."
+
+[[mixins]]
+config = "plimit.mixins.json"
+
+[[dependencies.plimit]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.plimit]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.plimit]]
+modId = "particlemimicry"
+type = "required"
+versionRange = "[0.7.4,)"
+ordering = "AFTER"
+side = "BOTH"
